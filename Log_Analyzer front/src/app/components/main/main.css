@@ -1,0 +1,44 @@
+/* Container principal */
+.main-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #0b1f3a;
+}
+
+/* Sections individuelles */
+.upload-section,
+.filter-section,
+.table-section {
+  flex: 1 1 300px;
+  background-color: #f8fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #c5ccd6;
+  box-shadow: 0 4px 12px rgba(11, 31, 58, 0.15);
+  color: #111827;
+}
+
+/* Tablettes : tout en pile verticale */
+@media (max-width: 1024px) {
+  .main-container {
+    flex-direction: column;
+  }
+
+  .upload-section,
+  .filter-section,
+  .table-section {
+    flex: 1 1 100%;
+  }
+}
+
+/* Mobiles : ajustements supplémentaires */
+@media (max-width: 768px) {
+  .upload-section,
+  .filter-section,
+  .table-section {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+}

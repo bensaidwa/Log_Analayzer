@@ -1,0 +1,177 @@
+{
+  "filename" : "test2.log",
+  "format" : "LOG4J",
+  "logId" : "2cdacdfd-c94a-4036-bd68-4c2574070615",
+  "lines" : [ {
+    "timestamp" : "2026-01-26 10:15:01",
+    "level" : "INFO",
+    "thread" : "N/A",
+    "classe" : "com.myapp.Main",
+    "message" : "Application started [cid=LOG123]",
+    "correlationId" : "LOG123",
+    "raw" : "2026-01-26 10:15:01 INFO com.myapp.Main - Application started [cid=LOG123]",
+    "format" : "LOG4J"
+  }, {
+    "timestamp" : "2026-01-26 10:15:02",
+    "level" : "DEBUG",
+    "thread" : "N/A",
+    "classe" : "com.myapp.config.Loader",
+    "message" : "Loading configuration file [cid=LOG124]",
+    "correlationId" : "LOG124",
+    "raw" : "2026-01-26 10:15:02 DEBUG com.myapp.config.Loader - Loading configuration file [cid=LOG124]",
+    "format" : "LOG4J"
+  }, {
+    "timestamp" : "2026-01-26 10:15:03",
+    "level" : "WARN",
+    "thread" : "N/A",
+    "classe" : "com.myapp.service.UserService",
+    "message" : "User not found",
+    "correlationId" : "N/A",
+    "raw" : "2026-01-26 10:15:03 WARN com.myapp.service.UserService - User not found",
+    "format" : "LOG4J"
+  }, {
+    "timestamp" : "2026-01-26 10:15:04",
+    "level" : "ERROR",
+    "thread" : "N/A",
+    "classe" : "com.myapp.service.PaymentService",
+    "message" : "Payment failed [cid=LOG125]",
+    "correlationId" : "LOG125",
+    "raw" : "2026-01-26 10:15:04 ERROR com.myapp.service.PaymentService - Payment failed [cid=LOG125]",
+    "format" : "LOG4J"
+  }, {
+    "timestamp" : "2026-01-26 10:15:05",
+    "level" : "TRACE",
+    "thread" : "N/A",
+    "classe" : "com.myapp.utils.Helper",
+    "message" : "Trace message without CID",
+    "correlationId" : "N/A",
+    "raw" : "2026-01-26 10:15:05 TRACE com.myapp.utils.Helper - Trace message without CID",
+    "format" : "LOG4J"
+  }, {
+    "timestamp" : "2026-01-26 10:16:01.123",
+    "level" : "INFO",
+    "thread" : "main",
+    "classe" : "com.myapp.Application",
+    "message" : "Starting Application [cid=SPRING123]",
+    "correlationId" : "SPRING123",
+    "raw" : "2026-01-26 10:16:01.123 INFO 12345 --- [main] com.myapp.Application : Starting Application [cid=SPRING123]",
+    "format" : "SPRING_BOOT"
+  }, {
+    "timestamp" : "2026-01-26 10:16:02.456",
+    "level" : "INFO",
+    "thread" : "main",
+    "classe" : "o.s.b.w.e.tomcat.TomcatWebServer",
+    "message" : "Tomcat started on port(s): 8080 [cid=SPRING124]",
+    "correlationId" : "SPRING124",
+    "raw" : "2026-01-26 10:16:02.456 INFO 12345 --- [main] o.s.b.w.e.tomcat.TomcatWebServer : Tomcat started on port(s): 8080 [cid=SPRING124]",
+    "format" : "SPRING_BOOT"
+  }, {
+    "timestamp" : "2026-01-26 10:16:03.789",
+    "level" : "ERROR",
+    "thread" : "worker-1",
+    "classe" : "com.myapp.service.PaymentService",
+    "message" : "Payment failed",
+    "correlationId" : "N/A",
+    "raw" : "2026-01-26 10:16:03.789 ERROR 12345 --- [worker-1] com.myapp.service.PaymentService : Payment failed",
+    "format" : "SPRING_BOOT"
+  }, {
+    "timestamp" : "2026-01-26 10:16:04",
+    "level" : "WARN",
+    "thread" : "N/A",
+    "classe" : "67890",
+    "message" : "[scheduler-2] com.myapp.jobs.CleanupJob : Job cleanup warning [cid=SPRING125]",
+    "correlationId" : "SPRING125",
+    "raw" : "2026-01-26 10:16:04 WARN 67890 --- [scheduler-2] com.myapp.jobs.CleanupJob : Job cleanup warning [cid=SPRING125]",
+    "format" : "LOG4J"
+  }, {
+    "timestamp" : "Jan 26 10:17:01",
+    "level" : "INFO",
+    "thread" : "N/A",
+    "classe" : "sshd",
+    "message" : "Accepted password for user1 [cid=SYS123]",
+    "correlationId" : "SYS123",
+    "raw" : "Jan 26 10:17:01 myhost sshd[1234]: Accepted password for user1 [cid=SYS123]",
+    "format" : "SYSLOG"
+  }, {
+    "timestamp" : "Jan 26 10:17:02",
+    "level" : "INFO",
+    "thread" : "N/A",
+    "classe" : "kernel",
+    "message" : "CPU temperature high [cid=SYS124]",
+    "correlationId" : "SYS124",
+    "raw" : "Jan 26 10:17:02 myhost kernel: CPU temperature high [cid=SYS124]",
+    "format" : "SYSLOG"
+  }, {
+    "timestamp" : "Jan 26 10:17:03",
+    "level" : "INFO",
+    "thread" : "N/A",
+    "classe" : "cron",
+    "message" : "Job executed",
+    "correlationId" : "N/A",
+    "raw" : "Jan 26 10:17:03 myhost cron[5678]: Job executed",
+    "format" : "SYSLOG"
+  }, {
+    "timestamp" : "Jan 26 10:17:04",
+    "level" : "INFO",
+    "thread" : "N/A",
+    "classe" : "systemd",
+    "message" : "Service restarted successfully [cid=SYS125]",
+    "correlationId" : "SYS125",
+    "raw" : "Jan 26 10:17:04 myhost systemd: Service restarted successfully [cid=SYS125]",
+    "format" : "SYSLOG"
+  }, {
+    "timestamp" : "26/Jan/2026:10:18:01 +0000",
+    "level" : "INFO",
+    "thread" : "N/A",
+    "classe" : "HTTP",
+    "message" : "GET /index.html HTTP/1.1 → 127.0.0.1 (200)",
+    "correlationId" : "NCSA123",
+    "raw" : "127.0.0.1 - - [26/Jan/2026:10:18:01 +0000] \"GET /index.html HTTP/1.1\" 200 1024 [cid=NCSA123]",
+    "format" : "NCSA_COMMON"
+  }, {
+    "timestamp" : "26/Jan/2026:10:18:02 +0000",
+    "level" : "INFO",
+    "thread" : "N/A",
+    "classe" : "HTTP",
+    "message" : "POST /login HTTP/1.1 → 192.168.1.1 (401)",
+    "correlationId" : "N/A",
+    "raw" : "192.168.1.1 - - [26/Jan/2026:10:18:02 +0000] \"POST /login HTTP/1.1\" 401 512",
+    "format" : "NCSA_COMMON"
+  }, {
+    "timestamp" : "26/Jan/2026:10:18:03 +0000",
+    "level" : "INFO",
+    "thread" : "N/A",
+    "classe" : "HTTP",
+    "message" : "PUT /update HTTP/1.1 → 10.0.0.5 (204)",
+    "correlationId" : "NCSA124",
+    "raw" : "10.0.0.5 - - [26/Jan/2026:10:18:03 +0000] \"PUT /update HTTP/1.1\" 204 0 [cid=NCSA124]",
+    "format" : "NCSA_COMMON"
+  }, {
+    "timestamp" : null,
+    "level" : "UNKNOWN",
+    "thread" : "N/A",
+    "classe" : "N/A",
+    "message" : "Random line that does not match any pattern [cid=UNKNOWN123]",
+    "correlationId" : "UNKNOWN123",
+    "raw" : "Random line that does not match any pattern [cid=UNKNOWN123]",
+    "format" : "UNKNOWN"
+  }, {
+    "timestamp" : null,
+    "level" : "UNKNOWN",
+    "thread" : "N/A",
+    "classe" : "N/A",
+    "message" : "Another line with special characters !@#$%^&*() [cid=UNKNOWN124]",
+    "correlationId" : "UNKNOWN124",
+    "raw" : "Another line with special characters !@#$%^&*() [cid=UNKNOWN124]",
+    "format" : "UNKNOWN"
+  }, {
+    "timestamp" : null,
+    "level" : "UNKNOWN",
+    "thread" : "N/A",
+    "classe" : "N/A",
+    "message" : "2026-01-26 This is a malformed timestamp line [cid=UNKNOWN125]",
+    "correlationId" : "UNKNOWN125",
+    "raw" : "2026-01-26 This is a malformed timestamp line [cid=UNKNOWN125]",
+    "format" : "UNKNOWN"
+  } ]
+}

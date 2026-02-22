@@ -1,0 +1,41 @@
+/* Toolbar principale */
+mat-toolbar {
+  background-color: #0b1f3a !important; /* bleu nuit Vermeg */
+  color: #e5e7eb !important; /* texte clair */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+  padding: 0 1.5rem;
+}
+
+/* Spacer pour pousser les boutons à droite */
+mat-toolbar .spacer {
+  flex: 1 1 auto;
+}
+
+/* Boutons Material */
+mat-toolbar button.mat-button {
+  color: #e5e7eb; /* texte clair */
+  font-weight: 500;
+  margin-left: 0.5rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Hover / focus */
+mat-toolbar button.mat-button:hover {
+  background-color: #1a4fa3; /* bleu accent Vermeg */
+  color: #ffffff;
+}
+
+/* Active / selected (si tu veux mettre un bouton en surbrillance) */
+mat-toolbar button.mat-button.active {
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Responsive – pour tablette / mobile */
+@media (max-width: 768px) {
+  mat-toolbar button.mat-button {
+    font-size: 0.85rem;
+    padding: 6px 8px;
+  }
+}

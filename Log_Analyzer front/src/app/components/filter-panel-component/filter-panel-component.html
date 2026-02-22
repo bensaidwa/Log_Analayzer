@@ -1,0 +1,24 @@
+<div class="search-filter">
+  <input
+    type="text"
+    placeholder="Rechercher par Correlation ID (exact ou début)"
+    (input)="onSearchCID($event.target.value)"
+  >
+
+  <input
+    type="text"
+    placeholder="Rechercher par Message"
+    (input)="onSearch($event.target.value)"
+  >
+
+  <select (change)="onLevelChange($event)">
+    <option value="">Tous les niveaux</option>
+    <option value="INFO">INFO ({{ stats['INFO'] }})</option>
+    <option value="WARN">WARN ({{ stats['WARN'] }})</option>
+    <option value="ERROR">ERROR ({{ stats['ERROR'] }})</option>
+    <option value="DEBUG">DEBUG ({{ stats['DEBUG'] }})</option>
+    <option value="TRACE">TRACE ({{ stats['TRACE'] }})</option>
+  </select>
+
+  <button (click)="onReset()">Réinitialiser</button>
+</div>

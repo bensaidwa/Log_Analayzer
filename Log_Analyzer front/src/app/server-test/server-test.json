@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "id": "uuid",
+            "timestamp": "2026-01-05T10:30:00.123Z",
+            "level": "ERROR",
+            "correlationId": "abc-123-def",
+            "message": "Failed to process request",
+            "logger": "com.example.OrderService",
+            "sourceFile": "order-service.log",
+            "lineNumber": 1542,
+            "threadName": "http-nio-8080-exec-1"
+        },
+        {
+            "id": "uuid",
+            "timestamp": "2026-01-05T10:32:15.456Z",
+            "level": "ERROR",
+            "correlationId": "ghi-456-jkl",
+            "message": "Database connection timeout",
+            "logger": "com.example.DatabaseConnector",
+            "sourceFile": "db-connector.log",
+            "lineNumber": 678,
+            "threadName": "db-connection-pool-2"
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+<main>
+  <div class="upload-section">
+    <h2>Uploader des fichiers de log</h2>
+    <p>Sélectionnez jusqu'à {{ MAX_FILES }} fichiers (.log ou .txt), maximum {{ MAX_FILE_SIZE_MB }} Mo chacun.</p>
+
+    <!-- Hidden input -->
+    <input
+      #fileInput
+      type="file"
+      (change)="onFilesSelected($event)"
+      style="display: none;"
+      accept=".log,.txt,text/plain"
+      multiple
+    >
+
+    <button mat-raised-button color="accent" (click)="openFileDialog()">
+      <mat-icon>cloud_upload</mat-icon>
+      Choisir des fichiers
+    </button>
+    <br><br>
+
+    <div
+      class="drop-zone"
+      (click)="openFileDialog()"
+      (dragover)="onDragOver($event)"
+      (drop)="onDrop($event)"
+    >
+      <p>Glissez-déposez vos fichiers ici ou cliquez pour sélectionner</p>
+    </div>
+
+    <!-- Selected files list -->
+    <div *ngIf="selectedFiles.length > 0" class="files-list">
+      <h3>Fichiers sélectionnés ({{ selectedFiles.length }}/{{ MAX_FILES }})</h3>
+      <ul>
+        <li *ngFor="let file of selectedFiles">
+          <span>{{ file.name }}</span>
+          <span>({{ (file.size / 1024 / 1024).toFixed(2) }} Mo)</span>
+          <button mat-icon-button color="warn" (click)="removeFile(file)">
+            <mat-icon>close</mat-icon>
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <div *ngIf="selectedFiles.length === 0" class="empty-state">
+      <p>Aucun fichier sélectionné pour le moment.</p>
+    </div>  
+    <div class="actions" *ngIf="selectedFiles.length > 0">
+  <button
+  mat-raised-button
+  color="primary"
+  (click)="submitFiles()"
+  [disabled]="selectedFiles.length === 0"
+>
+  <mat-icon>send</mat-icon>
+  Envoyer les fichiers
+</button>
+
+    </div>
+  </div>
+
+
+<!-- Bouton pour afficher/cacher -->
+<button 
+  mat-raised-button 
+  color="accent" 
+  (click)="onToggleLogs()"
+  style="margin-top: 20px;"
+>
+  <mat-icon *ngIf="!isLogTableVisible">visibility</mat-icon>
+  <mat-icon *ngIf="isLogTableVisible">visibility_off</mat-icon>
+  {{ isLogTableVisible ? 'Cacher les logs' : 'Afficher les logs' }}
+</button>
+
+<!-- Affiche les logs + panel uniquement si isLogTableVisible -->
+<div *ngIf="isLogTableVisible && uploadedLogs.length > 0">
+ <app-filter-panel-component
+  [logs]="uploadedLogs"
+  (filteredLogs)="uploadedLogsFiltered = $event">
+</app-filter-panel-component>
+
+<app-log-table-component
+  [logs]="uploadedLogsFiltered"
+  [visible]="isLogTableVisible">
+</app-log-table-component>
+
+</div>
+
+<!-- Message si aucun log -->
+<div *ngIf="showNoLogsMessage" class="no-logs-message">
+  <p>Aucun log disponible. Veuillez importer des fichiers.</p>
+</div>

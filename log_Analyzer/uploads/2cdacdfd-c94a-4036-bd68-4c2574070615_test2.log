@@ -1,0 +1,19 @@
+2026-01-26 10:15:01 INFO com.myapp.Main - Application started [cid=LOG123]
+2026-01-26 10:15:02 DEBUG com.myapp.config.Loader - Loading configuration file [cid=LOG124]
+2026-01-26 10:15:03 WARN com.myapp.service.UserService - User not found
+2026-01-26 10:15:04 ERROR com.myapp.service.PaymentService - Payment failed [cid=LOG125]
+2026-01-26 10:15:05 TRACE com.myapp.utils.Helper - Trace message without CID
+2026-01-26 10:16:01.123 INFO 12345 --- [main] com.myapp.Application : Starting Application [cid=SPRING123]
+2026-01-26 10:16:02.456 INFO 12345 --- [main] o.s.b.w.e.tomcat.TomcatWebServer : Tomcat started on port(s): 8080 [cid=SPRING124]
+2026-01-26 10:16:03.789 ERROR 12345 --- [worker-1] com.myapp.service.PaymentService : Payment failed
+2026-01-26 10:16:04 WARN 67890 --- [scheduler-2] com.myapp.jobs.CleanupJob : Job cleanup warning [cid=SPRING125]
+Jan 26 10:17:01 myhost sshd[1234]: Accepted password for user1 [cid=SYS123]
+Jan 26 10:17:02 myhost kernel: CPU temperature high [cid=SYS124]
+Jan 26 10:17:03 myhost cron[5678]: Job executed
+Jan 26 10:17:04 myhost systemd: Service restarted successfully [cid=SYS125]
+127.0.0.1 - - [26/Jan/2026:10:18:01 +0000] "GET /index.html HTTP/1.1" 200 1024 [cid=NCSA123]
+192.168.1.1 - - [26/Jan/2026:10:18:02 +0000] "POST /login HTTP/1.1" 401 512
+10.0.0.5 - - [26/Jan/2026:10:18:03 +0000] "PUT /update HTTP/1.1" 204 0 [cid=NCSA124]
+Random line that does not match any pattern [cid=UNKNOWN123]
+Another line with special characters !@#$%^&*() [cid=UNKNOWN124]
+2026-01-26 This is a malformed timestamp line [cid=UNKNOWN125]

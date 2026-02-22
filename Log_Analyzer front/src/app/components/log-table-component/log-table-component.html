@@ -1,0 +1,47 @@
+<!-- Only show table if visible and logs exist -->
+<div *ngIf="visible && logs && logs.length">
+  <div *ngFor="let log of logs" class="log-container">
+    <h3>{{ log.filename }} (Overall Format: {{ log.format }})</h3>
+    
+    <div class="table-wrapper">
+      <cdk-virtual-scroll-viewport
+        itemSize="50"
+        class="virtual-viewport"
+        [minBufferPx]="400"
+        [maxBufferPx]="800">
+        
+        <table class="log-table">
+          <thead>
+            <tr>
+              <th>Timestamp</th>
+              <th>Level</th>
+              <th>Thread</th>
+              <th>Class</th>
+              <th>Message / Raw</th>
+              <th>Correlation ID</th>
+              <th>Line Format</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *cdkVirtualFor="let line of log.lines; trackBy: trackByLine">
+              <td>{{ line.timestamp || '-' }}</td>
+              <td>{{ line.level || '-' }}</td>
+              <td>{{ line.thread || '-' }}</td>
+              <td>{{ line.classe || '-' }}</td>
+              <td>
+                <span *ngIf="line.message">{{ line.message }}</span>
+                <span *ngIf="!line.message && line.raw">{{ line.raw }}</span>
+                <span *ngIf="!line.message && !line.raw">-</span>
+              </td>
+              <td>{{ line.correlationId || '-' }}</td>
+              <td>{{ line.format || '-' }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </cdk-virtual-scroll-viewport>
+    </div>
+  </div>
+</div>
+
+<!-- Message if no logs -->
+  
